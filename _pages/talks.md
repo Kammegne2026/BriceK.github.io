@@ -7,7 +7,7 @@ author_profile: true
 
 ## Forthcoming
 
-- **CERMICS, École des Ponts, France** — Numerical tensor methods for three-particle systems with arbitrary angular momentum and parity. Seminar date to be announced.
+- **CERMICS, École des Ponts, France** — Numerical tensor methods for three-particle systems with arbitrary angular momentum and parity. 5 January 2027.
 
   <details>
   <summary>Abstract</summary>
