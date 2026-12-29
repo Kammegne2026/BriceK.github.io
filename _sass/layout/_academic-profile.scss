@@ -1,0 +1,90 @@
+/* A restrained academic palette and readable content, layered over Academic Pages. */
+html:not([data-theme="dark"]) {
+  --global-base-color: #244e70;
+  --global-link-color: #1d577b;
+  --global-link-color-hover: #123952;
+  --global-link-color-visited: #365869;
+  --global-text-color: #28333d;
+  --global-masthead-link-color: #28333d;
+  --global-masthead-link-color-hover: #1d577b;
+  --global-border-color: #dce5eb;
+  --global-footer-bg-color: #f3f6f8;
+  --profile-accent: #1d577b;
+  --profile-muted: #52616e;
+}
+html[data-theme="dark"] {
+  --global-link-color: #8ed3ec;
+  --global-link-color-hover: #b6e3f3;
+  --global-link-color-visited: #afccdf;
+  --profile-accent: #8ed3ec;
+  --profile-muted: #d1dce4;
+}
+
+.page__title {
+  font-size: 2rem;
+  line-height: 1.16;
+  letter-spacing: -0.035em;
+}
+.page__content {
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+.page__content h2 {
+  margin-top: 1.8em;
+  padding-bottom: .45em;
+  line-height: 1.25;
+}
+.page__content h3 { line-height: 1.35; }
+.profile-lead { font-size: 1.08em; line-height: 1.65; }
+.author__name { line-height: 1.25; }
+.author__bio { line-height: 1.45; }
+.author__urls a { overflow-wrap: anywhere; }
+.page__content a { text-underline-offset: .15em; }
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--profile-accent);
+  outline-offset: 3px;
+}
+.research-directions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.25rem;
+}
+.research-directions article {
+  border-left: 3px solid var(--profile-accent);
+  padding: .2rem .9rem;
+  min-width: 0;
+}
+.research-directions h3 { margin: 0 0 .45rem; font-size: 1.05em; }
+.research-directions p { margin: 0; font-size: .95em; }
+.publication-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.publication-entry {
+  border-bottom: 1px solid var(--global-border-color);
+  padding: 1rem 0;
+}
+.publication-entry:last-child { border-bottom: 0; }
+.publication-entry h3 { margin: 0 0 .4rem; font-size: 1.07em; }
+.publication-entry h3 a { text-decoration: none; }
+.publication-entry h3 a:hover { text-decoration: underline; }
+.publication-entry p { margin: .25rem 0; }
+.publication-authors, .publication-journal, .publication-doi {
+  font-size: .91em;
+  color: var(--profile-muted);
+}
+.publication-doi a { overflow-wrap: anywhere; }
+.page__content details { margin: .5em 0; }
+.page__content summary { cursor: pointer; color: var(--profile-accent); font-weight: 600; }
+.page__content table { display: block; overflow-x: auto; }
+@media (max-width: 750px) {
+  .page__title { font-size: 1.65rem; }
+  .research-directions { grid-template-columns: 1fr; }
+  .page__content { line-height: 1.55; }
+}
+@media print {
+  .masthead, .sidebar, .page__footer, #theme-toggle { display: none !important; }
+  .page { width: 100% !important; float: none !important; margin: 0 !important; padding: 0 !important; }
+}

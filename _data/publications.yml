@@ -1,0 +1,41 @@
+# Peer-reviewed publications, grouped by research area.
+- heading: "Quantum systems and numerical tensor methods"
+  papers:
+    - year: 2026
+      title: "The development of a high-accuracy, low-cost, numerical tensor method for the P states of three-particle systems"
+      authors: "Brice Kammegne Tcheugam, Henryk A. Witek and Hazel Cox"
+      journal: "The Journal of Chemical Physics"
+      details: "165(15), 154109"
+      doi: "10.1063/5.0356420"
+    - year: 2025
+      title: "Ground and excited S states of three-body systems using a numerical tensor method"
+      authors: "Kammegne T. Brice, Fi Murdoch, Kyle M. P. Fitzgerald and Hazel Cox"
+      journal: "Molecular Physics"
+      details: "e2561867"
+      doi: "10.1080/00268976.2025.2561867"
+    - year: 2025
+      title: "Numerical tensor method for atomic and exotic three-particle systems"
+      authors: "Kammegne Tcheugam Brice, Michael Melgaard, Marilia Pavlidou and Hazel Cox"
+      journal: "Physical Review A"
+      details: "111(2), 022812"
+      doi: "10.1103/PhysRevA.111.022812"
+    - year: 2024
+      title: "Bound-state stability of Coulomb three-body systems using numerical tensor methods"
+      authors: "Kammegne Tcheugam Brice, Michael Melgaard and Hazel Cox"
+      journal: "Physical Review A"
+      details: "109(6), 062812"
+      doi: "10.1103/PhysRevA.109.062812"
+- heading: "Mathematical modelling"
+  papers:
+    - year: 2023
+      title: "Mathematical Modelling of the Spatial Distribution of a COVID-19 Outbreak with Vaccination Using Diffusion Equation"
+      authors: "Brice Kammegne, Kayode Oshinubi, Oluwatosin Babasola, Olumuyiwa James Peter, Olumide Babatope Longe, Roseline Bosede Ogunrinde, Emmanuel Olurotimi Titiloye, Roseline Toyin Abah and Jacques Demongeot"
+      journal: "Pathogens"
+      details: "12(1), 88"
+      doi: "10.3390/pathogens12010088"
+    - year: 2022
+      title: "Analysis of an initial value problem for an extracellular and intracellular model of hepatitis C virus infection"
+      authors: "Alexis Nangue, Alan D. Rendall, Kammegne Tcheugam Brice and Patrick Steve Kamdem Simo"
+      journal: "International Journal of Biomathematics"
+      details: "15(6), 2250041"
+      doi: "10.1142/s1793524522500413"

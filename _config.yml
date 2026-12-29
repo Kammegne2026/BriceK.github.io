@@ -9,14 +9,14 @@
 # Basic Site Settings
 locale                   : "en-US"   
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Brice Website"
+title                    : "Brice Kammegne Tcheugam"
 title_separator          : "-"
-name                     : &name "Brice K."
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://kammegne2026.github.io/BriceK.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+name                     : &name "Brice Kammegne Tcheugam"
+description              : &description "Postdoctoral researcher in applied mathematics, numerical analysis and scientific computing at CERMICS, École des Ponts."
+url                      : "https://kammegne2026.github.io"
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+baseurl                  : "/BriceK.github.io"
+repository               : "Kammegne2026/BriceK.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "Brice.jpeg"
-  name             : "Brice Kammegne"
+  name             : "Brice Kammegne Tcheugam"
   pronouns         : # example: "he/his"  
-  bio              : "Mathematician working in quantum chemistry"
-  location         : "Brighton"
-  employer         : "University of Sussex, UK"
+  bio              : "Postdoctoral researcher in applied mathematics and scientific computing"
+  location         : "France"
+  employer         : "CERMICS, École des Ponts"
   uri              : # URL
-  email            : "kb604@sussex.ac.uk" 
+  email            : "brice.kammegne-tcheugam@enpc.fr"
 
   # Academic websites
   academia         : # URL
@@ -38,10 +38,10 @@ author:
   googlescholar    : "https://scholar.google.com/citations?view_op=list_works&hl=en&user=jdW5WMoAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/my-orcid?orcid=0000-0001-5950-5669"
+  orcid            : "https://orcid.org/0000-0001-5950-5669"
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : 
   researchgate     : # "https://www.researchgate.net/profile/Brice-Kammegne/stats/report/weekly/2026-06-07"
  
 
@@ -50,13 +50,13 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "Kammegne2026"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : 
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -94,7 +94,7 @@ publication_category:
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
@@ -124,7 +124,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # No blog posts are published yet.
   path                   : # blank (default) uses feed.xml
 
 

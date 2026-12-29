@@ -1,36 +1,24 @@
 ---
-layout: archive
+layout: single
 title: "Publications"
 permalink: /publications/
 author_profile: true
+redirect_from:
+  - /publication/2009-10-01-paper-title-number-1
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<p>Peer-reviewed journal articles. My publication profiles are also available on <a href="{{ site.author.orcid }}">ORCID</a> and <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
 
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
+{% for group in site.data.publications %}
+  <h2>{{ group.heading | escape }}</h2>
+  <ul class="publication-list" aria-label="{{ group.heading | escape }}">
+    {% for paper in group.papers %}
+    <li class="publication-entry">
+      <h3><a href="https://doi.org/{{ paper.doi | escape }}">{{ paper.title | escape }}</a></h3>
+      <p class="publication-authors">{{ paper.authors | escape }}</p>
+      <p class="publication-journal"><em>{{ paper.journal | escape }}</em> · {{ paper.details | escape }} ({{ paper.year }})</p>
+      <p class="publication-doi"><a href="https://doi.org/{{ paper.doi | escape }}">DOI: {{ paper.doi | escape }}</a></p>
+    </li>
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+  </ul>
+{% endfor %}
