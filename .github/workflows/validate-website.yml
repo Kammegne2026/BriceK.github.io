@@ -1,0 +1,45 @@
+name: Validate academic website
+
+on:
+  pull_request:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      JEKYLL_ENV: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.2'
+          bundler-cache: true
+      - name: Build Jekyll site (no deployment)
+        run: bundle exec jekyll build --destination _site
+      - name: Check generated pages and profile assets
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          site = Path('_site')
+          for path in ('index.html', 'research/index.html', 'publications/index.html', 'talks/index.html', 'teaching/index.html', 'cv/index.html', 'images/Brice.jpeg', 'assets/css/main.css'):
+              assert (site / path).is_file(), f'Missing generated page or asset: {path}'
+          publications = (site / 'publications/index.html').read_text(encoding='utf-8')
+          dois = (
+              '10.1063/5.0356420',
+              '10.1080/00268976.2025.2561867',
+              '10.1103/PhysRevA.111.022812',
+              '10.1103/PhysRevA.109.062812',
+              '10.3390/pathogens12010088',
+              '10.1142/s1793524522500413',
+          )
+          for doi in dois:
+              assert 'https://doi.org/' + doi in publications, f'Missing DOI: {doi}'
+          assert 'Paper Title Number' not in publications
+          print('Site pages, assets and publication links verified.')
+          PY
